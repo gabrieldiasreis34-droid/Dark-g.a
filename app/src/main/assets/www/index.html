@@ -1,29 +1,28 @@
 <!doctype html>
 <html lang="pt-BR">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#08070d">
-<title>Dark g.a.</title>
-<link rel="stylesheet" href="styles.css">
-</head>
-<body>
-<div class="app-shell">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#08070d"><title>Dark g.a.</title><link rel="stylesheet" href="styles.css"></head>
+<body><div class="app-shell">
 <header><div class="brand"><div class="brand-mark">D</div><div><b>DARK <span>G.A</span></b><small>STUDIO • CREATE WITHOUT LIMITS</small></div></div><button id="themeBtn" class="icon-btn" aria-label="Alternar brilho">◐</button></header>
 <main>
-<section class="hero"><div class="eyebrow">YOUR SOUND. YOUR UNIVERSE.</div><h1>Crie algo<br><em>inesquecível.</em></h1><p>Seu estúdio musical e visual, direto no seu dispositivo.</p><div class="hero-actions"><button class="primary" data-open="studio">＋ Novo projeto</button><button class="ghost" data-open="library">Minha biblioteca</button></div><div class="orb orb1"></div><div class="orb orb2"></div></section>
-<section class="section-head"><div><small>WORKSPACE</small><h2>Seu estúdio</h2></div><span class="local-tag">● SALVO NO DISPOSITIVO</span></section>
+<section class="hero"><div class="eyebrow">YOUR SOUND. YOUR UNIVERSE.</div><h1>Crie algo<br><em>inesquecível.</em></h1><p>Seu estúdio musical e visual, direto no seu dispositivo.</p><div class="hero-actions"><button class="primary" data-open="generate">✦ Gerar projeto</button><button class="ghost" data-open="studio">Abrir Dark Studio</button></div><div class="orb orb1"></div><div class="orb orb2"></div></section>
+<section class="section-head"><div><small>CREATE</small><h2>Criação musical</h2></div><span class="local-tag">● PROJETO LOCAL</span></section>
 <section class="tiles">
-<button class="tile tile-large" data-open="studio"><span class="tile-icon">▥</span><b>Beat Maker</b><small>Crie ritmos e sequências</small><span class="tile-arrow">↗</span></button>
-<button class="tile" data-open="mixer"><span class="tile-icon">◫</span><b>DJ Mixer</b><small>Controle e misture sons</small><span class="tile-arrow">↗</span></button>
-<button class="tile" data-open="visualizer"><span class="tile-icon">◎</span><b>Visualizador</b><small>Som em movimento</small><span class="tile-arrow">↗</span></button>
-<button class="tile" data-open="library"><span class="tile-icon">♫</span><b>Biblioteca</b><small>Seus arquivos e projetos</small><span class="tile-arrow">↗</span></button>
+<button class="tile tile-large" data-open="generate"><span class="tile-icon">✦</span><b>Generate Project</b><small>Crie uma base Brazilian Phonk com um toque</small><span class="tile-arrow">↗</span></button>
+<button class="tile" data-open="studio"><span class="tile-icon">▥</span><b>Dark Studio</b><small>Ritmo, piano roll e produção</small><span class="tile-arrow">↗</span></button>
+<button class="tile" data-open="mixer"><span class="tile-icon">◫</span><b>DJ Mixer</b><small>Mixagem e volumes</small><span class="tile-arrow">↗</span></button>
+<button class="tile" data-open="vocal"><span class="tile-icon">♬</span><b>Vocal Mix</b><small>Preparação vocal</small><span class="tile-arrow">↗</span></button>
 </section>
-<section class="section-head"><div><small>QUICK ACCESS</small><h2>Ferramentas</h2></div></section>
+<section class="section-head"><div><small>AI & CREATIVE TOOLS</small><h2>Ferramentas inteligentes</h2></div></section>
+<section class="tiles">
+<button class="tile" data-open="cover"><span class="tile-icon">✧</span><b>AI Cover Art</b><small>Capas para lançamentos</small><span class="tile-arrow">↗</span></button>
+<button class="tile" data-open="spectrum"><span class="tile-icon">▤</span><b>Spectrum Video</b><small>Visual para Reels e Shorts</small><span class="tile-arrow">↗</span></button>
+<button class="tile" data-open="lab"><span class="tile-icon">⌕</span><b>Lab</b><small>Análise de faixa e versões</small><span class="tile-arrow">↗</span></button>
+<button class="tile" data-open="pitch"><span class="tile-icon">↗</span><b>Spotify Pitching</b><small>Apresentação para playlists</small><span class="tile-arrow">↗</span></button>
+<button class="tile" data-open="games"><span class="tile-icon">♫</span><b>Dark Games</b><small>Dark Song Piano</small><span class="tile-arrow">↗</span></button>
+<button class="tile" data-open="library"><span class="tile-icon">▣</span><b>Biblioteca</b><small>Arquivos e projetos locais</small><span class="tile-arrow">↗</span></button>
+</section>
+<section class="section-head"><div><small>QUICK ACCESS</small><h2>Mais ferramentas</h2></div></section>
 <div class="tools"><button data-open="equalizer">Equalizador <span>↗</span></button><button data-open="export">Exportar padrão <span>↗</span></button><button data-open="settings">Configurações <span>↗</span></button></div>
 </main>
-<nav class="bottom-nav"><button class="active" data-open="home">⌂<small>Início</small></button><button data-open="studio">▥<small>Studio</small></button><button data-open="visualizer">◎<small>Visual</small></button><button data-open="library">♫<small>Biblioteca</small></button></nav>
-</div>
-<dialog id="panel"><div class="panel-top"><div><small id="panel-kicker">DARK G.A STUDIO</small><h2 id="panel-title">Beat Maker</h2></div><button id="closePanel" class="icon-btn">✕</button></div><div id="panel-content"></div></dialog>
-<script src="app.js"></script>
-</body></html>
+<nav class="bottom-nav"><button class="active" data-open="home">⌂<small>Início</small></button><button data-open="studio">▥<small>Studio</small></button><button data-open="generate">✦<small>IA</small></button><button data-open="library">♫<small>Biblioteca</small></button></nav></div>
+<dialog id="panel"><div class="panel-top"><div><small id="panel-kicker">DARK G.A STUDIO</small><h2 id="panel-title">Beat Maker</h2></div><button id="closePanel" class="icon-btn">✕</button></div><div id="panel-content"></div></dialog><script src="app.js"></script></body></html>
