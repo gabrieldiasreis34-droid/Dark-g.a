@@ -17,3 +17,5 @@ Cada envio para `main` executa o workflow **Build Android APK**. Ao concluir, o 
 - Tema escuro inicial
 
 Não inclui mecanismos para burlar pagamentos, autenticação ou créditos de serviços de terceiros. O objetivo é implementar funcionalidades próprias e legítimas.
+
+Build trigger: 2026-12-23T19:35:51.300Z
